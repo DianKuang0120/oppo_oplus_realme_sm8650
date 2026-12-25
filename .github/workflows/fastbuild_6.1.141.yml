@@ -497,7 +497,10 @@ jobs:
             echo "CONFIG_STRICT_DEVMEM=n" >> ./arch/arm64/configs/gki_defconfig
             echo "CONFIG_IO_STRICT_DEVMEM=n" >> ./arch/arm64/configs/gki_defconfig
             echo "CONFIG_DEVTMPFS_MOUNT=y" >> ./arch/arm64/configs/gki_defconfig
-            echo "CONFIG_HUGETLBFS=y" >> ./arch/arm64/configs/gki_defconfig
+            echo "CONFIG_NTFS3_FS=y" >> ./arch/arm64/configs/gki_defconfig
+            echo "CONFIG_NTFS3_LZX_XPRESS=y" >> ./arch/arm64/configs/gki_defconfig
+            echo "CONFIG_NTFS3_FS_POSIX_ACL=y" >> ./arch/arm64/configs/gki_defconfig
+            echo "CONFIG_NTFS3_64BIT_CLUSTER=y" >> ./arch/arm64/configs/gki_defconfig
             echo "CONFIG_WERROR=n" >> ./arch/arm64/configs/gki_defconfig
             # 未经测试的配置选项，可能导致bug
             #echo "CONFIG_CGROUP_DEVICE=y" >> ./arch/arm64/configs/gki_defconfig
